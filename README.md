@@ -1,3 +1,7 @@
+
+<img width="1587" height="661" alt="image" src="https://github.com/user-attachments/assets/f739a76a-5311-4fd1-9b95-30876aed306c" />
+
+
 # 🤖 Automated Candidate Processing — n8n Workflow
 
 An end-to-end recruitment automation workflow built with **n8n** that automatically screens, scores, and processes job applicants as soon as they apply — without any manual effort.
